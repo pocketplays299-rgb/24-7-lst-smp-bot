@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "solocloud.host",
-    "port": 25565,
+    "ip": "LST-SMP-S2.aternos.me",
+    "port": 14799,
     "version": "1.20.1",
     "try-creative": false
   },
